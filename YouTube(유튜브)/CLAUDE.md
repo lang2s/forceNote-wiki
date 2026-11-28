@@ -34,6 +34,15 @@
 - Research(조사)/       원 조사 자료: 플레이북 v1, 트렌드 리포트(2026-09), 자동화 지형도 (HTML, 브라우저로 열기)
 - Pipeline(파이프라인)/   반자동 제작 실험 계획
 
+## 브라우저 작업 (Chrome)
+여러 컴퓨터의 Chrome이 같은 계정에 연결돼 있다. 헷갈리지 않게 아래 규칙을 지킨다.
+- 브라우저 작업은 운영자 Mac의 Chrome에서만 한다.
+  - 컴퓨터 이름: gimhyeon-uui-macbookair-local (MacBook Air, macOS)
+  - Claude in Chrome 연결: osPlatform `macOS`, deviceId `3d0889fa-cd9a-4bd2-96e0-eca4e95ef24a` (2026-11-28 11:27 운영자가 다시 연결해 고름. 이전 ID a500bdbc-… 는 끊김. 표시 이름 "Browser N"은 연결 순서라 바뀔 수 있으니 이름으로 고르지 않는다)
+- 시작할 때 `list_connected_browsers`로 목록을 보고 위 deviceId를 `select_browser`로 고른다.
+- Windows 등 다른 컴퓨터의 브라우저(회사 PC P0A106243-001, HYUNSIG, DESKTOP-QL83ELB 포함)는 쓰지 않는다. 회사 PC 화면·계정은 특히 열지 않는다.
+- 위 deviceId가 목록에 없거나, macOS 브라우저가 둘 이상이거나, 어느 쪽인지 확실하지 않으면 작업하지 말고 먼저 운영자에게 묻는다.
+
 ## 대본 작성 규칙
 - 타임코드 / 화면 액션 / 나레이션 세 열. 훅 15초, 가치 약속 먼저
 - 8분 이상이면 챕터 3개 이상. 챕터 타임코드는 설명란 템플릿에 그대로 복사
