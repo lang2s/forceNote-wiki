@@ -1,4 +1,15 @@
+---
+tags: [youtube, forcenote, intent, 기준문서]
+source: 운영자 작성 (Claude Academy AI-Native SDLC 형식)
+created: 2026-09-06
+aliases: [intent, 채널 기획, Open questions, 미결 질문]
+---
+
 # Intent: Salesforce 한국어 유튜브 채널
+
+> ForceNote 채널의 문제·목표·제약·미결 질문. 방향이 바뀌면 이 파일부터 고친다.
+
+---
 Author: Tom (Salesforce 개발자). Status: draft. Created: 2026-09-06. Updated: 2026-11-28.
 
 ## Problem
@@ -45,3 +56,10 @@ Author: Tom (Salesforce 개발자). Status: draft. Created: 2026-09-06. Updated:
 - Research(조사)/salesforce-youtube-trend-report.html — 6축 조사와 전략 수정 제안 (2026-09-06)
 - Guidelines(지침)/trend-summary.md — 인용 가능한 수치 (기준일 2026-11-28, 9월 수치 포함)
 - 프로젝트 지침 (2026-11-28 확정) https://claude.ai/artifact/W4dxxQnf3B1wku4TJR3pYb
+
+## 관련 노트
+- [[playbook-summary]]
+- [[trend-summary]]
+- [[title-and-checklist]]
+- [플레이북 v1](<../Research(조사)/salesforce-youtube-playbook.html>)
+- [트렌드 리포트 (2026-09)](<../Research(조사)/salesforce-youtube-trend-report.html>)

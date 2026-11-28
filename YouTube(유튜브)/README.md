@@ -11,3 +11,9 @@
 | Editing(편집)/ | 완성 영상·자막·썸네일 |
 | Research(조사)/ | 원 조사 자료: 플레이북 v1, 트렌드 리포트 (2026-09), 자동화 지형도 |
 | Pipeline(파이프라인)/ | 반자동 제작 실험 |
+
+## 노트
+이 폴더를 Obsidian vault로 열면 아래 링크로 연결된다.
+- [[intent]] · [[playbook-summary]] · [[trend-summary]]
+- [[script-template]] · [[description-template]] · [[title-and-checklist]]
+- [[01-data-structure]]

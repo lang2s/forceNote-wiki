@@ -1,4 +1,15 @@
+---
+tags: [youtube, forcenote, 대본, 기초, data-model]
+source: salesforce-youtube-playbook.html 3장 01편 대본
+created: 2026-09-06
+aliases: [01편, 데이터 구조, 객체 필드 관계, data structure]
+---
+
 # 01. Salesforce 데이터 구조 10분 정리 — 객체·필드·관계
+
+> [기초] 01편 대본(10분): 객체·필드·관계를 실제 화면으로 설명. 톤·분량의 기준 예시.
+
+---
 
 - 시리즈: 기초
 - 형식: 화면 녹화 + 나레이션 (얼굴 없음)
@@ -25,3 +36,8 @@
 3. "페이지 레이아웃에 추가" 체크 ← 여기서 많이 놓침
 4. Contact의 Account 필드 = Lookup 관계. 롤업 요약이 필요하면 Master-Detail
 5. 설정 → Schema Builder로 전체 구조 확인
+
+## 관련 노트
+- [[script-template]]
+- [[playbook-summary]]
+- [[description-template]]

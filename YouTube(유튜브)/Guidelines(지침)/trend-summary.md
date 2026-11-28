@@ -1,4 +1,15 @@
+---
+tags: [youtube, forcenote, trend, Agentforce, 기준문서]
+source: Salesforce 보도자료·Salesforce Developers Blog·Salesforce Ben (본문 출처 [1]~[5])
+created: 2026-11-28
+aliases: [trend-summary, 트렌드 요약, 인용 수치, AIforce]
+---
+
 # trend-summary.md
+
+> 영상·설명란에서 인용해도 되는 Salesforce 트렌드와 수치. 여기 없는 수치는 "미확인"이라고 말한다.
+
+---
 
 - 상태: 운영자 확인 완료 (2026-11-28)
 - 기준일: 2026-11-28
@@ -115,3 +126,7 @@ Salesforce의 현재 메시지는 "Agentic Enterprise"다. 사람이 Salesforce 
 3. Salesforce Developers Blog, "New in Salesforce Developer Edition: Agentforce Vibes IDE, Claude 4.5, MCP" (2026-04): https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp
 4. Salesforce Developers Blog, "The Salesforce Developer's Guide to the Winter '27 Release" (2026-10): https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release
 5. 9월 트렌드 리포트: Research(조사)/salesforce-youtube-trend-report.html (조사일 2026-09-06). 원문 출처 목록은 그 파일의 "주요 출처" 절
+
+## 관련 노트
+- [[intent]]
+- [트렌드 리포트 (2026-09)](<../Research(조사)/salesforce-youtube-trend-report.html>)

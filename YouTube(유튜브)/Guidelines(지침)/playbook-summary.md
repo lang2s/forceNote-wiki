@@ -1,4 +1,15 @@
+---
+tags: [youtube, forcenote, playbook, 12편목록]
+source: salesforce-youtube-playbook.html (플레이북 v1, 2026-09)
+created: 2026-09-06
+aliases: [playbook, 플레이북, 12편 목록, channel plan]
+---
+
 # 채널 플레이북 v1 요약 (2026-09)
+
+> 플레이북 v1 요약: 채널 컨셉, 시리즈, 초기 12편 목록, 제작 워크플로, 운영 지표.
+
+---
 
 ## 컨셉
 "Salesforce, 문서 말고 화면으로 배웁니다. 국내 실무자가 매주 하나씩 — 어드민 기초부터 Apex 연동까지."
@@ -30,3 +41,9 @@
 
 ## 운영 지표
 처음 12편은 조회수 안 봄. 롱폼 평균 시청 지속률(목표 45~55%)과 검색 유입 비율만. 500구독 도달 시 Hype CTA
+
+## 관련 노트
+- [[intent]]
+- [[script-template]]
+- [[01-data-structure]]
+- [플레이북 v1](<../Research(조사)/salesforce-youtube-playbook.html>)
