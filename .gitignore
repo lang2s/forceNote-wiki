@@ -3,7 +3,10 @@ learn-claude-code-main/
 workspace/
 
 # Claude Code 로컬 설정 (머신별, 커밋 제외)
-/.claude/
+# 단 공용 훅 설정(settings.json)과 훅 스크립트(hooks/)는 추적 — Chrome 기기 제한 훅
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/
 
 # macOS
 .DS_Store
