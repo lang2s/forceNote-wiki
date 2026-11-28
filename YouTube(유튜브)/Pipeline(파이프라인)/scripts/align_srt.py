@@ -80,10 +80,22 @@ def align(lines, words):
                 rmap[i] = rmap[prev]
             else:
                 rmap[i] = rmap[prev] + (rmap[nxt] - rmap[prev]) * (i - prev) / (nxt - prev)
+    # 보간한 시각은 말 시작·끝과 어긋날 수 있어, 0.5초 안의 가장 가까운 단어 경계로 맞춘다
+    starts = [w["start"] for w in words]
+    ends = [w["end"] for w in words]
+
+    def snap(t, edges):
+        best = min(edges, key=lambda e: abs(e - t))
+        return best if abs(best - t) <= 0.5 else t
+
     cues, pos = [], 0
     for l in lines:
         n = len(norm(l))
-        start, end = rmap[pos], rmap[pos + n - 1]
+        start, end = snap(rmap[pos], starts), snap(rmap[pos + n - 1], ends)
+        if pos:  # 앞 자막의 마지막 글자 다음에 처음 시작하는 단어가 이 자막의 시작
+            nxt = [s for s in starts if s >= rmap[pos - 1] - 0.05]
+            if nxt and abs(min(nxt) - rmap[pos]) <= 0.6:
+                start = min(nxt)
         cues.append([start, end, l])
         pos += n
     for i in range(len(cues) - 1):  # 다음 자막 시작 전까지 유지, 최소 0.8초

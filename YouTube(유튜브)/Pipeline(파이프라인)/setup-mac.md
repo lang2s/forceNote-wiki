@@ -38,6 +38,14 @@ aliases: [Mac 설치 가이드, 제작 환경 설치, setup mac]
 | HyperFrames | 모션 그래픽 | 시험 영상 렌더 |
 | auto-editor | 무음 구간 | `auto-editor --version` |
 
+## 2-1. 시험에서 확인한 것 (2026-11-28, MacBook Air)
+- 설치: ffmpeg 9.1, Python 3.12(brew, 시스템 3.9라 추가), mlx-whisper 0.4.3, auto-editor 29.3.1을 `~/Desktop/forceNote/.venv`에, HyperFrames 플러그인 0.9.105. sudo 불필요
+- Whisper large-v3-turbo 첫 실행 약 110초(모델 다운로드 포함), 30초 오디오 재실행 3초
+- HyperFrames 플러그인 0.9.105가 npm에 없는 CLI 0.9.105를 찾아 실패 → `npx hyperframes@0.9.104`로 직접 실행해 해결(npm에 새 버전이 올라오면 해소될 것으로 추정)
+- HyperFrames는 사용 통계 전송이 기본이다. 끄려면 명령마다 `HYPERFRAMES_NO_TELEMETRY=1`
+- Noto Sans KR은 내장 폰트가 아니어서 google/fonts의 NotoSansKR[wght].ttf(OFL)를 프로젝트 assets/fonts에 넣어 쓴다
+- 훅 27.5초 슬라이드 렌더 12초
+
 Parakeet 받아쓰기는 한국어를 지원하지 않는다(25개 유럽어, NVIDIA 모델 카드). 받아쓰기는 Whisper만 쓴다.
 
 ## 3. DaVinci Resolve 연결 (무료판, 2026-11-28 결정)
@@ -58,6 +66,8 @@ auto-editor T01-hook.wav --edit none \
   --cut-out 3.2sec,5.0sec --cut-out 12.4sec,13.1sec \
   --export resolve -o T01-hook.fcpxml --no-open
 ```
+
+**주의 (2026-11-28 Mac 시험):** auto-editor 29.3.1은 모노 wav를 넣으면 컷 결과 오디오가 2배속으로 줄어든다. 녹음은 스테레오로 저장하거나 먼저 `ffmpeg -i in.wav -ac 2 -ar 48000 in-stereo.wav`로 바꾼다. zsh에서 컷 구간을 변수로 넘길 때는 배열을 쓴다.
 
 무음만 자동으로 줄일 때는 `--edit none`을 빼고 `--margin 0.2sec`를 준다. 자른 뒤의 오디오로 다시 받아쓰기해야 SRT 시각이 타임라인과 맞는다.
 
