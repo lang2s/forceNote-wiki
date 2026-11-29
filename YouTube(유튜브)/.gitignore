@@ -1,9 +1,0 @@
-# 영상·오디오 원본은 git에 넣지 않음
-*.mp4
-*.mov
-*.webm
-*.wav
-*.mp3
-node_modules/
-Pipeline(파이프라인)/**/out/
-Pipeline(파이프라인)/**/.env
